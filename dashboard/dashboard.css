@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+#menu-lateral {
+    border-right: 1px solid rgb(104, 104, 104);
+    width: 16vw;
+    height: 100vh;
+}
+
+body {
+    background-color: #2a0767;
+    display: flex;
+}
+
+#logo {
+    height: 18vh;
+}
+
+#logo img {
+    width: 15vw;
+}
+
+.box-icon i {
+    color: white;
+}
+
+.box-icon p {
+    color: white;
+    font-size: 12px;
+}
+
+.box-icon {
+    display: flex;
+    padding-left: 2vw;
+    gap: 20px;
+    height: 9vh;
+    align-items: center;
+
+}
+
+hr {
+    border: 1px solid rgb(104, 104, 104);
+    width: 90%;
+}
+
+#box-hr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 9vh;
+
+}
+
+#box-avatar img {
+    width: 3vw;
+}
+
+#cabecalho {
+    width: 84vw;
+    display: flex;
+    justify-content: flex-end;
+    height: 18vh;
+}
+
+#box-search {
+    width: 30vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#box-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#box-input input {
+    width: 15vw;
+    height: 7vh;
+    border-radius: 20px;
+    width: 20vw;
+    background-color: #2a0767;
+    border: 1px solid rgb(104, 104, 104);
+    outline: none;
+    padding-left: 10px;
+
+}
+
+#box-input i {
+    margin-left: -30px;
+    position: absolute;
+    margin-top: 13px;
+    color: rgb(104, 104, 104);
+}
+
+#box-input input::placeholder {
+    color: rgb(104, 104, 104);
+    /* padding: 10px; */
+}
+
+#box-avatar i {
+    color: white;
+    font-size: 19px;
+}
+
+#box-avatar img {
+    width: 4vw;
+}
+
+#regresso {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+}
+
+.icone {
+    width: 200px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #4C1AB7;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.icone-caixa {
+    width: 60px;
+    height: 60px;
+    background-color: #7438f5;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone p{
+    font-size: 12px;
+}
+
+.icone strong{
+    font-size: 16px;
+}
+
+.icone a{
+    font-size: 11px;
+}
+
+.icone a{
+    color:#9367f1;
+    
+}
